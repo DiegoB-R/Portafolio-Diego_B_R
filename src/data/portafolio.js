@@ -1,7 +1,7 @@
 /* =====================================================================
    EDITA AQUÍ TU INFORMACIÓN. Todo el sitio se arma a partir de esto.
    - Deja "sitio" o "codigo" vacío ("") si el proyecto no tiene; el botón no aparece.
-   - "visual" elige la ilustración: "kinetic", "web", "memora", "api", "tablero" o "portafolio".
+   - "visual" elige la ilustración: "kinetic", "web", "memora", "api" o "tablero".
    - "imagen" es una ruta dentro de public/ (ej. "img/primerpaso.jpg").
    - El orden del arreglo es el orden del carrusel.
    ===================================================================== */
@@ -70,7 +70,8 @@ export default {
       etiquetas: ['Vue 3', 'Vite', 'CSS', 'GitHub Actions', 'GitHub Pages'],
       sitio: 'https://diegob-r.github.io/Portafolio-Diego_B_R/',
       codigo: 'https://github.com/DiegoB-R/Portafolio-Diego_B_R',
-      visual: 'portafolio',
+      visual: 'web',
+      imagen: 'img/portafolio.jpg',
       escena: '#ffd447'
     }
     // Agrega más proyectos copiando uno de los bloques de arriba.

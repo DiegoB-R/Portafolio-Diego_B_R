@@ -36,12 +36,14 @@ defineProps({ stack: { type: Array, required: true } })
 .grupo ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 30px}
 .grupo li{
   font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(1.6rem,3.6vw,2.75rem);line-height:1.15;
-  font-variation-settings:"wght" 500,"wdth" 85;transition:font-variation-settings .35s,color .35s;
+  font-variation-settings:"wght" 500,"wdth" 85;transition:color .3s;
   display:inline-flex;align-items:center;gap:.3em;
 }
-.logo{width:.72em;height:.72em;flex:none;fill:currentColor;opacity:.85;transition:opacity .35s,transform .35s}
-.grupo li:hover .logo{opacity:1;transform:scale(1.08)}
-.grupo li:hover{font-variation-settings:"wght" 800,"wdth" 100;color:var(--amarillo)}
+/* El hover no cambia el tamaño del texto: si cambiara, el elemento brincaría de línea
+   y el cursor saldría y entraría sin parar */
+.logo{width:.72em;height:.72em;flex:none;fill:currentColor;opacity:.85;transition:opacity .3s,transform .3s}
+.grupo li:hover{color:var(--amarillo)}
+.grupo li:hover .logo{opacity:1;transform:scale(1.12) rotate(-6deg)}
 
 @media (max-width:860px){
   .grupo{grid-template-columns:1fr;gap:10px}

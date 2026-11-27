@@ -9,7 +9,7 @@ const letras = ref([])
 
 // Cada letra engrosa y se ensancha según t (0 = delgada, 1 = gruesa y angosta)
 const fijar = (l, t) => {
-  const w = 300 + t * 500, wd = 100 - t * 25
+  const w = 300 + t * 350, wd = 100 - t * 15
   l.style.fontVariationSettings = `"wght" ${w.toFixed(0)},"wdth" ${wd.toFixed(1)},"opsz" 96`
 }
 
@@ -78,8 +78,8 @@ onBeforeUnmount(() => {
 <style scoped>
 .hero{
   background:var(--azul);color:#fff;position:relative;overflow:hidden;
-  min-height:100svh;display:flex;align-items:flex-end;
-  padding-block:120px 56px;
+  min-height:78svh;display:flex;align-items:flex-end;
+  padding-block:110px 48px;
 }
 .hero::before{ /* trama de líneas que da textura sin ser un degradado */
   content:"";position:absolute;inset:0;pointer-events:none;
@@ -88,8 +88,8 @@ onBeforeUnmount(() => {
 .envoltura{position:relative}
 .nombre{
   font-family:"Bricolage Grotesque",sans-serif;
-  font-size:clamp(4rem,17vw,18rem);font-weight:400;
-  line-height:.86;letter-spacing:-.035em;
+  font-size:clamp(3.5rem,12.5vw,12.5rem);font-weight:400;
+  line-height:.9;letter-spacing:-.03em;
   margin-left:-.04em;user-select:none;
 }
 .fila{display:block;white-space:nowrap}
@@ -114,7 +114,7 @@ onBeforeUnmount(() => {
   .acciones{justify-content:flex-start}
 }
 @media (max-width:560px){
-  .hero{padding-bottom:40px;min-height:88svh}
-  .nombre{font-size:31vw}
+  .hero{padding-bottom:40px;min-height:70svh}
+  .nombre{font-size:23vw}
 }
 </style>

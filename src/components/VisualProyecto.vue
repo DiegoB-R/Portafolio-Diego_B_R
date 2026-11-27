@@ -66,15 +66,6 @@ const respuestas = [
       </div>
     </div>
   </div>
-
-  <!-- Este portafolio: el propio hero en miniatura -->
-  <div v-else-if="proyecto.visual === 'portafolio'" class="navegador">
-    <div class="navegador-barra"><i></i><i></i><i></i><span>{{ dominio(proyecto.sitio) }}</span></div>
-    <div class="mini-hero">
-      <div class="mini-nombre"><span>Di<b>e</b>go</span><span>Blanco</span></div>
-      <div class="mini-pie"><i></i><em>Escríbeme</em></div>
-    </div>
-  </div>
 </template>
 
 <style scoped>
@@ -138,20 +129,4 @@ const respuestas = [
 .fila{display:grid;grid-template-columns:1fr 2fr 1fr .7fr;gap:8px}
 .fila i{display:block;height:9px;border-radius:4px;background:#e3e5ef}
 .fila i:last-child{background:#cfe9d9}
-
-/* Portafolio */
-.mini-hero{
-  aspect-ratio:16/10;background:#2b2bf5;color:#fff;padding:7% 7% 6%;
-  display:flex;flex-direction:column;justify-content:flex-end;gap:8%;
-  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 12%);
-}
-.mini-nombre{
-  font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(2rem,6.2vw,5rem);line-height:.86;letter-spacing:-.035em;
-  font-variation-settings:"wght" 300,"wdth" 100;display:flex;flex-direction:column;
-}
-.mini-nombre span + span{align-self:flex-end}
-.mini-nombre b{font-weight:inherit;font-variation-settings:"wght" 800,"wdth" 75}
-.mini-pie{display:flex;justify-content:space-between;align-items:center}
-.mini-pie i{display:block;width:45%;height:8px;border-radius:4px;background:rgba(255,255,255,.4)}
-.mini-pie em{font-style:normal;font-size:.75rem;font-weight:700;background:#ffd447;color:#14163a;padding:4px 12px;border-radius:99px}
 </style>

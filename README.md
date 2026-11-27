@@ -33,7 +33,7 @@ Todo el contenido vive en [`src/data/portafolio.js`](src/data/portafolio.js): co
 
 - El orden de `proyectos` es el orden del carrusel.
 - Deja `sitio` o `codigo` vacío si el proyecto no tiene; su botón no aparece.
-- `visual` elige la ilustración del proyecto: `kinetic`, `web`, `memora`, `api`, `tablero` o `portafolio`.
+- `visual` elige la ilustración del proyecto: `kinetic`, `web`, `memora`, `api` o `tablero`.
 - Las imágenes van en `public/img/` y se referencian como `img/archivo.jpg`.
 
 ## Estructura

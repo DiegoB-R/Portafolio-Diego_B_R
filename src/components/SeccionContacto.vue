@@ -41,7 +41,11 @@ const copiar = async () => {
 </template>
 
 <style scoped>
-.contacto{background:var(--amarillo);color:var(--tinta)}
+/* Mismo azul que el hero: la página abre y cierra igual; el amarillo queda solo como acento */
+.contacto{
+  background:var(--azul);color:#fff;position:relative;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 88px);
+}
 h2{
   font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(2.6rem,7vw,6rem);line-height:.95;
   font-variation-settings:"wght" 750,"wdth" 80;letter-spacing:-.03em;max-width:14ch;margin-bottom:28px;
@@ -51,13 +55,14 @@ p{font-size:1.2rem;max-width:44ch;margin-bottom:48px}
 .correo{
   display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:600;
   font-size:clamp(1.5rem,5.2vw,4rem);line-height:1.1;text-decoration:none;
-  overflow-wrap:anywhere;border-bottom:3px solid var(--tinta);padding-bottom:12px;margin-bottom:28px;
+  overflow-wrap:anywhere;border-bottom:3px solid rgba(255,255,255,.5);padding-bottom:12px;margin-bottom:28px;
+  transition:color .25s,border-color .25s;
 }
-.correo:hover{color:var(--azul);border-color:var(--azul)}
-.btn-lleno{background:var(--tinta);color:#fff;border-color:var(--tinta)}
-.btn-lleno:hover{background:var(--azul);border-color:var(--azul)}
-.btn-hueco:hover{background:var(--tinta);color:var(--amarillo);border-color:var(--tinta)}
-.contacto :focus-visible{outline-color:var(--azul)}
+.correo:hover{color:var(--amarillo);border-color:var(--amarillo)}
+.btn-lleno{background:var(--amarillo);color:var(--tinta);border-color:var(--amarillo)}
+.btn-lleno:hover{background:#fff;border-color:#fff}
+.btn-hueco{color:#fff;border-color:#fff}
+.btn-hueco:hover{background:#fff;color:var(--azul);border-color:#fff}
 
 .aviso{
   position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;

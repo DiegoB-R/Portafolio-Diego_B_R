@@ -1,4 +1,5 @@
 <script setup>
+import { iconos } from '../data/iconos.js'
 defineProps({ stack: { type: Array, required: true } })
 </script>
 
@@ -12,7 +13,12 @@ defineProps({ stack: { type: Array, required: true } })
       <div v-for="g in stack" :key="g.area" class="grupo">
         <h3>{{ g.area }}</h3>
         <ul>
-          <li v-for="i in g.items" :key="i">{{ i }}</li>
+          <li v-for="i in g.items" :key="i">
+            <svg v-if="iconos[i]" class="logo" viewBox="0 0 24 24" aria-hidden="true">
+              <path :d="iconos[i].path" />
+            </svg>
+            {{ i }}
+          </li>
         </ul>
       </div>
     </div>
@@ -31,7 +37,10 @@ defineProps({ stack: { type: Array, required: true } })
 .grupo li{
   font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(1.6rem,3.6vw,2.75rem);line-height:1.15;
   font-variation-settings:"wght" 500,"wdth" 85;transition:font-variation-settings .35s,color .35s;
+  display:inline-flex;align-items:center;gap:.3em;
 }
+.logo{width:.72em;height:.72em;flex:none;fill:currentColor;opacity:.85;transition:opacity .35s,transform .35s}
+.grupo li:hover .logo{opacity:1;transform:scale(1.08)}
 .grupo li:hover{font-variation-settings:"wght" 800,"wdth" 100;color:var(--amarillo)}
 
 @media (max-width:860px){

@@ -3,6 +3,7 @@
     <div class="envoltura">
       <a class="marca" href="#inicio">Diego Blanco</a>
       <nav aria-label="Secciones">
+        <a href="#servicios" class="opcional">Servicios</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#stack" class="opcional">Stack</a>
         <a href="#contacto">Contacto</a>

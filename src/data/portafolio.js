@@ -77,6 +77,38 @@ export default {
     // Agrega más proyectos copiando uno de los bloques de arriba.
   ],
 
+  // Sección "Qué ofrezco". "ejemplos" son nombres de proyectos de arriba que lo respaldan.
+  servicios: [
+    {
+      titulo: 'Apps móviles',
+      descripcion: 'Apps para Android e iOS con React Native y Expo, o nativas en Kotlin. Guardan los datos en el teléfono para seguir funcionando sin conexión y se publican en las tiendas.',
+      ejemplos: ['Kinetic', 'Memora']
+    },
+    {
+      titulo: 'Plataformas y sitios web',
+      descripcion: 'Sitios y plataformas rápidos que se adaptan a cualquier pantalla, con búsquedas y filtros para que la gente encuentre lo que busca, y publicados en la nube.',
+      ejemplos: ['PrimerPaso', 'Este portafolio']
+    },
+    {
+      titulo: 'Sistemas internos a la medida',
+      descripcion: 'Inventarios, bitácoras y paneles hechos para cómo trabaja tu equipo. También modernizo sistemas viejos sin detener la operación del día a día.',
+      ejemplos: ['GI Rowan']
+    },
+    {
+      titulo: 'APIs y backend',
+      descripcion: 'El servidor detrás de tu app: inicio de sesión seguro, reglas de negocio y bases de datos PostgreSQL, listo para conectarse con web y móvil.',
+      ejemplos: ['RubaStudio API']
+    }
+  ],
+
+  // Cómo construyo: lo que hace que una app aguante el uso real
+  principios: [
+    { titulo: 'Datos validados', texto: 'Cada petición se revisa antes de tocar la base de datos, así un error de captura no rompe nada.' },
+    { titulo: 'Sesiones seguras', texto: 'Inicio de sesión con tokens firmados que se renuevan solos y se pueden cerrar en cualquier momento.' },
+    { titulo: 'Funciona sin conexión', texto: 'Cuando hace falta, la app sigue trabajando sin internet y no pierde lo que el usuario hizo.' },
+    { titulo: 'Publicación automática', texto: 'Cada cambio se compila y se publica solo, con contenedores Docker o en la nube.' }
+  ],
+
   stack: [
     { area: 'Web', items: ['Vue 3', 'Vite', 'Astro', 'JavaScript', 'TypeScript', 'HTML', 'CSS'] },
     { area: 'Móvil', items: ['React Native', 'Expo', 'Kotlin', 'Jetpack Compose'] },

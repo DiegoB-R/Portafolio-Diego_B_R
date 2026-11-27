@@ -43,7 +43,7 @@ defineProps({ stack: { type: Array, required: true } })
    y el cursor saldría y entraría sin parar */
 .logo{width:.72em;height:.72em;flex:none;fill:currentColor;opacity:.85;transition:opacity .3s,transform .3s}
 .grupo li:hover{color:var(--amarillo)}
-.grupo li:hover .logo{opacity:1;transform:scale(1.12) rotate(-6deg)}
+.grupo li:hover .logo{opacity:1;transform:scale(1.1)}
 
 @media (max-width:860px){
   .grupo{grid-template-columns:1fr;gap:10px}
